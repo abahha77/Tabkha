@@ -1,0 +1,19 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0;
+}
+
+/* RTL Support */
+.app.rtl {
+  direction: rtl;
+}
+
+.app.rtl .main-content {
+  direction: rtl;
+}
